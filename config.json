@@ -1,0 +1,15 @@
+{
+  "profile": {
+    "name": "Kabelo Moobi",
+    "title": "Software Engineer",
+    "eyebrow": "@iamkabelomoobi",
+    "tagline": "Building production software from interface to infrastructure.",
+    "specialties": "FULL-STACK  /  CLOUD  /  SECURE ENGINEERING"
+  },
+  "stack": [
+    {"label": "FRONTEND", "line1": "TypeScript / React / Next.js", "line2": "React Native / Tailwind CSS"},
+    {"label": "BACKEND & DATA", "line1": "Node.js / PostgreSQL", "line2": "REST APIs / GraphQL"},
+    {"label": "CLOUD & INFRASTRUCTURE", "line1": "AWS / Docker / Linux", "line2": "GitHub Actions / CI/CD"}
+  ],
+  "include_private": false
+}

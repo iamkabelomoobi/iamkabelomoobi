@@ -1,6 +1,10 @@
-<h1 align="center">Kabelo Moobi</h1>
-
-<h3 align="center">Software Engineer • Full-Stack • Cloud & Secure Engineering</h3>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+    <img src="./assets/banner-light.svg" alt="Kabelo Moobi, software engineer focused on full-stack, cloud, and secure engineering" width="100%">
+  </picture>
+</p>
 
 <p align="center">
   Building production software across frontend, backend, databases, infrastructure, and UI/UX.
@@ -35,6 +39,14 @@ My primary stack is **TypeScript, React, Next.js, Node.js, PostgreSQL, GraphQL, 
 
 ---
 ## 🛠️ What I Work With
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+    <img src="./assets/stack-light.svg" alt="Primary technology stack for frontend, backend, data, and infrastructure" width="100%">
+  </picture>
+</p>
 
 ### Languages & Core
 
@@ -186,16 +198,17 @@ Full-Stack Engineering
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=iamkabelomoobi&show_icons=true&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamkabelomoobi&layout=compact&hide_border=true" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg">
+    <img src="./assets/activity-light.svg" alt="GitHub contribution metrics, 365-day activity calendar, and annual history" width="100%">
+  </picture>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=iamkabelomoobi&hide_border=true" />
-</p>
+<sub>Updated by GitHub Actions from contribution data available to this repository.</sub>
 
 ---
 
