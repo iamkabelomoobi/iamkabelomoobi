@@ -1,6 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="156" viewBox="0 0 960 156" role="img" aria-label="Technology stack">
-<rect x="1" y="1" width="958" height="154" rx="8" fill="#ffffff" stroke="#d2d8dc"/>
-<g font-family="Arial,Helvetica,sans-serif" fill="#203B4E"><rect x="28" y="24" width="24" height="3" fill="#07BAB9"/><text x="28" y="48" font-size="21" font-weight="600">Technology &amp; infrastructure</text>
-<path d="M322 68V132 M630 68V132" stroke="#d2d8dc"/>
-<g font-size="12" fill="#506574"><text x="28" y="80">FRONTEND</text><text x="345" y="80">BACKEND &amp; DATA</text><text x="653" y="80">CLOUD &amp; INFRASTRUCTURE</text></g>
-<g font-size="16"><text x="28" y="105" textLength="270" lengthAdjust="spacingAndGlyphs">TypeScript / React / Next.js</text><text x="345" y="105">Node.js / PostgreSQL</text><text x="345" y="128">REST APIs / GraphQL</text><text x="653" y="105">AWS / Docker / Linux</text><text x="653" y="128">GitHub Actions / CI/CD</text><text x="28" y="128" textLength="270" lengthAdjust="spacingAndGlyphs">React Native / Tailwind CSS</text></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="263" viewBox="0 0 360 263" role="img" aria-labelledby="title">
+  <title id="title">Kabelo Moobi’s technology stack</title>
+  <g font-family="Arial,Helvetica,sans-serif" fill="#203B4E">
+    <rect x="1" y="1" width="358" height="81" rx="8" fill="#f5fafa" stroke="#ccdcde"/>
+    <path d="M14 16v51" stroke="#179a97" stroke-width="2"/>
+    <text x="26" y="24" font-size="17" font-weight="700" fill="#155e63">Frontend</text>
+    <text x="26" y="47" font-size="17">TypeScript / React / Next.js</text>
+    <text x="26" y="68" font-size="17">React Native / Tailwind CSS</text>
+    <rect x="1" y="91" width="358" height="81" rx="8" fill="#f5fafa" stroke="#ccdcde"/>
+    <path d="M14 106v51" stroke="#179a97" stroke-width="2"/>
+    <text x="26" y="114" font-size="17" font-weight="700" fill="#155e63">Backend &amp; data</text>
+    <text x="26" y="137" font-size="17">Node.js / PostgreSQL</text>
+    <text x="26" y="158" font-size="17">REST APIs / GraphQL</text>
+    <rect x="1" y="181" width="358" height="81" rx="8" fill="#f5fafa" stroke="#ccdcde"/>
+    <path d="M14 196v51" stroke="#179a97" stroke-width="2"/>
+    <text x="26" y="204" font-size="17" font-weight="700" fill="#155e63">Cloud &amp; infrastructure</text>
+    <text x="26" y="227" font-size="17">AWS / Docker / Linux</text>
+    <text x="26" y="248" font-size="17">GitHub Actions / CI/CD</text>
+  </g>
+</svg>

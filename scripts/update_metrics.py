@@ -286,24 +286,23 @@ def read_config():
 
 
 def render_static(config, theme):
-    """Reuse the original Infinitum Form geometry and color palette."""
+    """Render the profile banner and stack cards from their SVG templates."""
     values = {key.upper(): value for key, value in config["profile"].items()}
     for i, group in enumerate(config["stack"], 1):
         values.update({f"GROUP{i}": group["label"], f"LINE{i}A": group["line1"], f"LINE{i}B": group["line2"]})
     result = {}
     for name in ("banner", "stack"):
         source = (ROOT / "templates" / f"{name}-{theme}.svg").read_text(encoding="utf-8")
+        text_right_edge = 916 if name == "banner" else 334
+
         def fit_line(match):
             tag, key, bare_key = match.groups()
             if tag is None:
                 return escape(values[bare_key])
-            if name == "banner":
-                x = int(re.search(r' x="(\d+)"', tag)[1])
-                size = int(re.search(r' font-size="(\d+)"', tag)[1])
-                spacing = re.search(r' letter-spacing="([^"]+)"', tag)
-                fit = fit_text(values[key], 916 - x, size, float(spacing[1]) if spacing else 0)
-            else:
-                fit = fit_text(values[key], 270, 12 if key.startswith("GROUP") else 16)
+            x = int(re.search(r' x="(\d+)"', tag)[1])
+            size = int(re.search(r' font-size="(\d+)"', tag)[1])
+            spacing = re.search(r' letter-spacing="([^"]+)"', tag)
+            fit = fit_text(values[key], text_right_edge - x, size, float(spacing[1]) if spacing else 0)
             return f'{tag}{fit}>{escape(values[key])}</text>'
 
         result[f"{name}-{theme}.svg"] = re.sub(

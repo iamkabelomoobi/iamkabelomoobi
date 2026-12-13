@@ -156,20 +156,35 @@ class MetricsTests(unittest.TestCase):
                 if name.startswith("banner"):
                     self.assertEqual(svg.count("A &lt;script&gt; &amp; {{NAME}}"), 2)
 
-    def test_long_static_text_fits_existing_layout(self):
+    def test_long_banner_text_fits_existing_layout(self):
         config = self.config
         config["profile"]["name"] = "W" * 40
         config["profile"]["title"] = "界" * 70
-        config["stack"][0]["line1"] = "W" * 32
         for theme in metrics.PALETTES:
-            for name, svg in metrics.render_static(config, theme).items():
+            root = ElementTree.fromstring(metrics.render_static(config, theme)[f"banner-{theme}.svg"])
+            fitted = [item for item in root.findall(".//{*}text") if "textLength" in item.attrib]
+            self.assertEqual(len(fitted), 2)
+            for label in fitted:
+                self.assertEqual(label.attrib["lengthAdjust"], "spacingAndGlyphs")
+                self.assertLessEqual(int(label.attrib["x"]) + float(label.attrib["textLength"]), 916)
+
+    def test_stack_cards_fit_long_text_in_a_narrow_preview(self):
+        long_line = "W" * 32
+        for group in self.config["stack"]:
+            group["line1"] = long_line
+        for theme in metrics.PALETTES:
+            with self.subTest(theme=theme):
+                svg = metrics.render_static(self.config, theme)[f"stack-{theme}.svg"]
                 root = ElementTree.fromstring(svg)
-                fitted = [item for item in root.findall(".//{*}text") if "textLength" in item.attrib]
-                self.assertEqual(len(fitted), 2 if name.startswith("banner") else 1)
-                for label in fitted:
-                    self.assertEqual(label.attrib["lengthAdjust"], "spacingAndGlyphs")
-                    limit = 916 if name.startswith("banner") else 322
-                    self.assertLess(int(label.attrib["x"]) + float(label.attrib["textLength"]), limit + 1)
+                self.assertLessEqual(int(root.attrib["width"]), 400)
+                lines = [line for line in root.findall(".//{*}text") if line.text == long_line]
+                self.assertEqual(len(lines), 3)
+                self.assertEqual(len({line.attrib["x"] for line in lines}), 1)
+                self.assertEqual(len({line.attrib["y"] for line in lines}), 3)
+                for line in lines:
+                    self.assertGreaterEqual(int(line.attrib["font-size"]), 17)
+                    self.assertEqual(line.attrib["lengthAdjust"], "spacingAndGlyphs")
+                    self.assertLessEqual(int(line.attrib["x"]) + float(line.attrib["textLength"]), 334)
 
     def test_validate_before_writing(self):
         with tempfile.TemporaryDirectory() as directory:

@@ -11,6 +11,8 @@ python3 scripts/update_metrics.py --static-only
 python3 -m unittest discover -s tests -v
 ```
 
+Open the [light stack cards](assets/stack-light.svg) or [dark stack cards](assets/stack-dark.svg) directly to preview the generated SVGs at full size.
+
 ## Refresh GitHub activity
 
 The [Update profile metrics](https://github.com/iamkabelomoobi/iamkabelomoobi/actions/workflows/profile-metrics.yml) workflow runs every six hours on the default branch. Use **Run workflow** there to refresh the graphics manually. The activity cards show a placeholder until the first successful run. The workflow uses the built-in repository token and requires permission to commit the generated SVGs.

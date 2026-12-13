@@ -7,9 +7,9 @@
     "specialties": "FULL-STACK  /  CLOUD  /  SECURE ENGINEERING"
   },
   "stack": [
-    {"label": "FRONTEND", "line1": "TypeScript / React / Next.js", "line2": "React Native / Tailwind CSS"},
-    {"label": "BACKEND & DATA", "line1": "Node.js / PostgreSQL", "line2": "REST APIs / GraphQL"},
-    {"label": "CLOUD & INFRASTRUCTURE", "line1": "AWS / Docker / Linux", "line2": "GitHub Actions / CI/CD"}
+    {"label": "Frontend", "line1": "TypeScript / React / Next.js", "line2": "React Native / Tailwind CSS"},
+    {"label": "Backend & data", "line1": "Node.js / PostgreSQL", "line2": "REST APIs / GraphQL"},
+    {"label": "Cloud & infrastructure", "line1": "AWS / Docker / Linux", "line2": "GitHub Actions / CI/CD"}
   ],
   "include_private": false
 }
