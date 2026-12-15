@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="263" viewBox="0 0 360 263" role="img" aria-labelledby="title">
+  <title id="title">Kabelo Moobi’s technology stack</title>
+  <g font-family="Arial,Helvetica,sans-serif" fill="#203B4E">
+    <rect x="1" y="1" width="358" height="81" rx="8" fill="#f5fafa" stroke="#ccdcde"/>
+    <path d="M14 16v51" stroke="#179a97" stroke-width="2"/>
+    <text x="26" y="24" font-size="17" font-weight="700" fill="#155e63">{{GROUP1}}</text>
+    <text x="26" y="47" font-size="17">{{LINE1A}}</text>
+    <text x="26" y="68" font-size="17">{{LINE1B}}</text>
+    <rect x="1" y="91" width="358" height="81" rx="8" fill="#f5fafa" stroke="#ccdcde"/>
+    <path d="M14 106v51" stroke="#179a97" stroke-width="2"/>
+    <text x="26" y="114" font-size="17" font-weight="700" fill="#155e63">{{GROUP2}}</text>
+    <text x="26" y="137" font-size="17">{{LINE2A}}</text>
+    <text x="26" y="158" font-size="17">{{LINE2B}}</text>
+    <rect x="1" y="181" width="358" height="81" rx="8" fill="#f5fafa" stroke="#ccdcde"/>
+    <path d="M14 196v51" stroke="#179a97" stroke-width="2"/>
+    <text x="26" y="204" font-size="17" font-weight="700" fill="#155e63">{{GROUP3}}</text>
+    <text x="26" y="227" font-size="17">{{LINE3A}}</text>
+    <text x="26" y="248" font-size="17">{{LINE3B}}</text>
+  </g>
+</svg>
